@@ -1,15 +1,8 @@
 # -*- coding: utf-8 -*-
-"""step1_auto_label_colab.ipynb
 
 # Step 1: Find ALL bubbles automatically (including the tiny ones)
 
-**What this does for you** Your frames are dark bubbles on a uniform gray background. A computer can find
-dark spots like that directly: it measures how much darker than the background each pixel is, and marks anything
-that is clearly darker than the frame's own grain. Because "clearly darker than the grain" is measured **per frame**,
-grainy frames are handled automatically.
-
-CPU is fine, no GPU needed.
-"""
+#CPU is fine, no GPU needed.
 
 from google.colab import drive
 drive.mount('/content/drive')
