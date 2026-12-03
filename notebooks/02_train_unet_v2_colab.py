@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""step2_train_v2_colab.py
+"""
 
 # Step 2 of 2: Train the improved model and compare it with plain thresholding
 
