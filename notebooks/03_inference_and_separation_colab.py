@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""step3_use_trained_model_colab(with_split_det).ipynb
+"""
 
 # Step 3: Use the trained model (works any time, no retraining)
 
